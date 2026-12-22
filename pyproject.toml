@@ -1,0 +1,9 @@
+[project]
+name="jagadish-system-design-expansion-sql-index-tuning-lab"
+version="0.1.0"
+description="Offline SQLite lab: ACID transfer, B-tree index plans, composite left-prefix rule, N+1 detection, and function-wrapped columns."
+requires-python=">=3.10"
+dependencies=[]
+
+[tool.pytest.ini_options]
+testpaths=["tests"]
